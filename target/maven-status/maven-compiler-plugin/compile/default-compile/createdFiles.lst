@@ -1,0 +1,6 @@
+com/emailsender/model/EmailRequest.class
+com/emailsender/EmailSenderApplication.class
+com/emailsender/model/EmailStatus.class
+com/emailsender/controller/EmailController.class
+com/emailsender/model/EmailSummary.class
+com/emailsender/service/EmailService.class
